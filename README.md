@@ -211,7 +211,7 @@ I'm always interested in discussing software engineering, backend development, a
 
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/fernando-sangopanta-a4b2521b4/)
 - **GitHub:** [Explore my repositories](https://github.com/fsangopanta)
-- **Email:** YOUR_EMAIL
+- **Email:** fernaulin@gmail.com
 
 ---
 
