@@ -215,7 +215,7 @@ Worked on projects exploring natural language processing and AI-powered applicat
 I'm always interested in discussing software engineering, backend development, architecture, and new technologies.
 
 - **LinkedIn:** [Connect with me](https://www.linkedin.com/in/fernando-sangopanta-a4b2521b4/)
-- **GitHub:** [Explore my repositories](https://github.com/fsangopanta)
+- **GitHub:** [Explore my repositories](https://github.com/fsangopanta?tab=repositories)
 - **Email:** fernaulin@gmail.com
 
 ---
