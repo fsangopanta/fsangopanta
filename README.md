@@ -97,7 +97,7 @@ My main technology stack includes **Java, Spring Boot, Spring WebFlux, Python, A
 ## 💼 Professional Experience
 
 ### Full Stack Software Developer
-**Conecta – Seproteico** | April 2025 – Present
+**Conecta – Seproteico** | January 2025 – Present
 
 Working on enterprise corporate banking applications, contributing to backend services and frontend functionality.
 
