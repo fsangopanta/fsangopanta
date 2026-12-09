@@ -112,7 +112,7 @@ Working on enterprise corporate banking applications, contributing to backend se
 **Technologies:** Java, Spring Boot, Spring WebFlux, Angular, TypeScript, PrimeNG, SQL Server, JUnit, Docker, Git.
 
 ### Frontend & Mobile Developer
-**Samasat** | October 2024 – January 2025
+**Samasat** | October 2024 – December 2024
 
 Contributed to web and Android application development, implementing user-facing features and integrating external services.
 
